@@ -1,4 +1,4 @@
-let oxigenio = Number (prompt ("Insira a quantidade de oxigenio restante (litros):"));
+alert("oi");
 let pessoas = Number(prompt("Insira a quantidade de pessoas em marte:"));
 const consumoDiario = 15; //litros por pessoa
 
